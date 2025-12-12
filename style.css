@@ -1,0 +1,13 @@
+.style{
+  padding: 8px 10px;
+  margin: 6px;
+}
+
+.circle{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: black;
+  display: inline-block;
+  margin: 8px;
+}
